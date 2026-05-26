@@ -1,0 +1,100 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\maxpi\\source\\repos\\CircusDiscordBot\\CircusDiscordBot\\CircusDiscordBot.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\maxpi\\source\\repos\\CircusDiscordBot\\CircusDiscordBot\\CircusDiscordBot.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\maxpi\\source\\repos\\CircusDiscordBot\\CircusDiscordBot\\CircusDiscordBot.csproj",
+        "projectName": "CircusDiscordBot",
+        "projectPath": "C:\\Users\\maxpi\\source\\repos\\CircusDiscordBot\\CircusDiscordBot\\CircusDiscordBot.csproj",
+        "packagesPath": "C:\\Users\\maxpi\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\maxpi\\source\\repos\\CircusDiscordBot\\CircusDiscordBot\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\maxpi\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Catalyst": {
+              "target": "Package",
+              "version": "[26.3.60, )"
+            },
+            "Catalyst.Models.English": {
+              "target": "Package",
+              "version": "[1.0.30952, )"
+            },
+            "Discord.Net": {
+              "target": "Package",
+              "version": "[3.19.1, )"
+            },
+            "LLamaSharp": {
+              "target": "Package",
+              "version": "[0.27.0, )"
+            },
+            "LLamaSharp.Backend.Cpu": {
+              "target": "Package",
+              "version": "[0.27.0, )"
+            },
+            "SkiaSharp": {
+              "target": "Package",
+              "version": "[3.119.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
