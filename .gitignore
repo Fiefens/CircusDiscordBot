@@ -1,0 +1,12 @@
+# build output
+bin/
+obj/
+
+# editor files
+.vs/
+*.user
+*.suo
+
+# secrets and models
+token.txt
+*.gguf
